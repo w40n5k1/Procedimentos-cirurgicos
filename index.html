@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procedimentos nasossinusais ilustrados</title>
+<meta name="claude:search" content="Diagrama anatômico interativo de seis procedimentos endoscópicos do nariz e dos seios paranasais, com o sistema olfatório. Alterna entre vista frontal e lateral, antes e depois da cirurgia, e entre um desenho esquemático e um crânio em proporções reais; cada procedimento pode ser destacado. Ilustração médica didática em português, tipo atlas de anatomia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* layout: one centred column; three switches, the figure, its legend, the caption of the selected item, the item buttons */
+  --bg:#F3F5F7;--ink:#18222C;--muted:#55626F;--line:#CBD3DB;--accent:#1B5E8A;--accent-soft:#DCEAF4;--pressed:#E2E7EC;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#12171C;--ink:#E7ECF1;--muted:#9AA7B3;--line:#33404C;--accent:#8CC3E8;--accent-soft:#1D3345;--pressed:#242E38;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#12171C;--ink:#E7ECF1;--muted:#9AA7B3;--line:#33404C;--accent:#8CC3E8;--accent-soft:#1D3345;--pressed:#242E38;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+main{max-width:560px;margin:0 auto;padding:20px 16px 32px;display:flex;flex-direction:column;gap:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<main id="nsx">
+<style>
+h1{font-family:var(--display);font-weight:500;font-size:28px;line-height:1.15;margin:0;text-wrap:balance}
+.sub{margin:4px 0 0;color:var(--muted);font-size:15px}
+</style>
+<header>
+<h1>Procedimentos nasossinusais</h1>
+<p class="sub">Seis procedimentos e o sistema olfatório, antes e depois da cirurgia.</p>
+</header>
+<style>
+.switches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg.wide{grid-column:1/-1}
+.seg button{flex:1;min-height:44px;border:0;background:transparent;font-size:14px;color:var(--muted)}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button.on{background:var(--pressed);color:var(--ink);font-weight:500}
+</style>
+<div class="switches">
+<div class="seg" role="group" aria-label="Momento"><button class="on" data-ph="0">Antes</button><button data-ph="1">Depois</button></div>
+<div class="seg" role="group" aria-label="Vista"><button class="on" data-vw="0">Frontal</button><button data-vw="1">Lateral</button></div>
+<div class="seg wide" role="group" aria-label="Estilo do desenho"><button class="on" data-st="1">Realístico</button><button data-st="0">Esquemático</button></div>
+</div>
+<style>
+figure{margin:0}
+figure svg{display:block;width:100%;height:auto;cursor:pointer;touch-action:manipulation}
+.cut{opacity:1}.after .cut{opacity:0}
+.post{opacity:0}.after .post{opacity:1}
+.veil{opacity:0;fill:var(--bg);fill-opacity:.74}
+.cut,.post,.veil{transition:opacity .35s}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted);margin:8px 0 0;padding:0;list-style:none}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+</style>
+<figure>
+<svg id="nsvFR" width="100%" viewBox="0 -148 380 498" role="img">
+<title>Vista frontal, crânio realístico</title><desc>Crânio inteiro em vista anterior, sem a mandíbula e em proporções reais, com os seios paranasais, o septo, as conchas nasais e o sistema olfatório vistos em corte.</desc>
+<defs><clipPath id="nscFR"><path d="M190 -122C166 -122 145 -120 128 -114C110 -108 96 -103 84 -96C70 -88 59 -80 50 -70C40 -60 32 -50 27 -38C21 -26 16 -13 12 0C9 12 8 24 8 35C8 50 10 66 12 80C14 96 16 111 18 125C20 138 22 150 23 160C24 170 21 180 19 190C19 196 20 200 24 203C36 208 52 216 64 232C80 238 94 250 102 272C106 286 110 296 115 304L119 307L190 307L261 307L265 304C270 296 274 286 278 272C286 250 300 238 316 232C328 216 344 208 356 203C360 200 361 196 361 190C359 180 356 170 357 160C358 150 360 138 362 125C364 111 366 96 368 80C370 66 372 50 372 35C372 24 371 12 368 0C364 -13 359 -26 353 -38C348 -50 340 -60 330 -70C321 -80 310 -88 296 -96C284 -103 270 -108 252 -114C235 -120 214 -122 190 -122Z"/><rect x="112" y="300" width="156" height="34"/></clipPath></defs>
+<path d="M190 -122C166 -122 145 -120 128 -114C110 -108 96 -103 84 -96C70 -88 59 -80 50 -70C40 -60 32 -50 27 -38C21 -26 16 -13 12 0C9 12 8 24 8 35C8 50 10 66 12 80C14 96 16 111 18 125C20 138 22 150 23 160C24 170 21 180 19 190C19 196 20 200 24 203C36 208 52 216 64 232C80 238 94 250 102 272C106 286 110 296 115 304L119 307L190 307L261 307L265 304C270 296 274 286 278 272C286 250 300 238 316 232C328 216 344 208 356 203C360 200 361 196 361 190C359 180 356 170 357 160C358 150 360 138 362 125C364 111 366 96 368 80C370 66 372 50 372 35C372 24 371 12 368 0C364 -13 359 -26 353 -38C348 -50 340 -60 330 -70C321 -80 310 -88 296 -96C284 -103 270 -108 252 -114C235 -120 214 -122 190 -122Z" fill="#EBE3D2" stroke="#A69C86"/>
+<path d="M190 262V305" stroke="#B9AE98" stroke-width="0.9"/>
+<g fill="#FDFCF8" stroke="#B5AC9A">
+<path d="M170 304h19v23q0 4-4 4h-11q-4 0-4-4Z"/><path d="M191 304h19v23q0 4-4 4h-11q-4 0-4-4Z"/>
+<path d="M154 304h15v19q0 4-4 4h-7q-4 0-4-4Z"/><path d="M211 304h15v19q0 4-4 4h-7q-4 0-4-4Z"/>
+<path d="M137 303h16v16q0 6-8 11q-8-5-8-11Z"/><path d="M227 303h16v16q0 6-8 11q-8-5-8-11Z"/>
+<path d="M124 304h12v16q0 4-4 4h-4q-4 0-4-4Z"/><path d="M244 304h12v16q0 4-4 4h-4q-4 0-4-4Z"/>
+<path d="M115 305h8v14q0 3-3 3h-2q-3 0-3-3Z"/><path d="M257 305h8v14q0 3-3 3h-2q-3 0-3-3Z"/>
+</g>
+<g>
+<path d="M61 94C54 72 44 44 36 18C28 22 19 32 16 48C16 80 20 130 28 166L26 183L48 174C50 150 52 120 61 94Z" fill="#DCD1BB"/>
+<path d="M151.5 134C151.5 116 146 100 128 94C108 88 80 91 66 104C56 113 53 134 57 152C61 170 80 180 104 181C126 182 146 176 150 160C151.5 152 151.5 142 151.5 134Z" fill="#D9CEB8" stroke="#A69C86"/>
+<ellipse cx="114" cy="140" rx="27" ry="21" fill="#D0C4AE"/>
+<circle cx="128" cy="133" r="2.8" fill="#A99C83"/>
+<path d="M121 131C115 136 112 144 113 150" fill="none" stroke="#A99C83" stroke-width="3" stroke-linecap="round"/>
+<path d="M108 157C100 162 92 166 84 167" fill="none" stroke="#B3A68D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M62 96C82 80 122 78 150 97M104 182C98 200 84 220 70 236M52 119L62 115M145 302C143 292 145 282 150 274" fill="none" stroke="#B9AE98" stroke-width="0.9"/>
+<path d="M190 -102C150 -100 104 -80 70 -46C52 -28 40 -4 35 20" fill="none" stroke="#CDC2AC" stroke-width="0.9" stroke-dasharray="5 2 1 2"/>
+<path d="M190 123L182 123Q179.5 123 179.5 125.5L179.5 182Q178.5 185.5 177.5 182L177.5 124Q177.5 121 175 121L176 121L176 106L182 106Q186 106 186 102L186 62C186 50 174 44 166 50C162 42 148 42 142 52C130 48 120 58 122 70C124 82 136 84 144 90C150 96 158 104 166 106L166 121L157 121Q153.5 121 153.5 124.5L153.5 182Q153.5 186 150 187C140 185 118 187 100 189C90 190 80 194 78 204C76 222 92 244 104 256C112 264 126 270 134 266Q141 262 141.5 252L143.3 214Q145 210.5 147.6 214L146.5 240L147 246Q147.5 258 162 259Q178 260 190 255Z" fill="#D9EAF8" stroke="#CF7F6B" stroke-width="1.1"/>
+</g>
+<g transform="matrix(-1 0 0 1 380 0)">
+<path d="M61 94C54 72 44 44 36 18C28 22 19 32 16 48C16 80 20 130 28 166L26 183L48 174C50 150 52 120 61 94Z" fill="#DCD1BB"/>
+<path d="M151.5 134C151.5 116 146 100 128 94C108 88 80 91 66 104C56 113 53 134 57 152C61 170 80 180 104 181C126 182 146 176 150 160C151.5 152 151.5 142 151.5 134Z" fill="#D9CEB8" stroke="#A69C86"/>
+<ellipse cx="114" cy="140" rx="27" ry="21" fill="#D0C4AE"/>
+<circle cx="128" cy="133" r="2.8" fill="#A99C83"/>
+<path d="M121 131C115 136 112 144 113 150" fill="none" stroke="#A99C83" stroke-width="3" stroke-linecap="round"/>
+<path d="M108 157C100 162 92 166 84 167" fill="none" stroke="#B3A68D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M62 96C82 80 122 78 150 97M104 182C98 200 84 220 70 236M52 119L62 115M145 302C143 292 145 282 150 274" fill="none" stroke="#B9AE98" stroke-width="0.9"/>
+<path d="M190 -102C150 -100 104 -80 70 -46C52 -28 40 -4 35 20" fill="none" stroke="#CDC2AC" stroke-width="0.9" stroke-dasharray="5 2 1 2"/>
+<path d="M190 123L182 123Q179.5 123 179.5 125.5L179.5 182Q178.5 185.5 177.5 182L177.5 124Q177.5 121 175 121L176 121L176 106L182 106Q186 106 186 102L186 62C186 50 174 44 166 50C162 42 148 42 142 52C130 48 120 58 122 70C124 82 136 84 144 90C150 96 158 104 166 106L166 121L157 121Q153.5 121 153.5 124.5L153.5 182Q153.5 186 150 187C140 185 118 187 100 189C90 190 80 194 78 204C76 222 92 244 104 256C112 264 126 270 134 266Q141 262 141.5 252L143.3 214Q145 210.5 147.6 214L146.5 240L147 246Q147.5 258 162 259Q178 260 190 255Z" fill="#D9EAF8" stroke="#CF7F6B" stroke-width="1.1"/>
+</g>
+<path d="M190 124.5V253.5" stroke="#D9EAF8" stroke-width="3"/>
+<g class="cut" fill="#F2A93B" stroke="#B8730C" stroke-width="0.8">
+<g>
+<path d="M147 212C162 208 180 216 183 232C185 247 174 257 160 256C151 255 147 248 150 241C153 234 152 230 147 230Z"/>
+<rect x="166" y="106" width="3.6" height="15" rx="1.2"/>
+<rect x="172.4" y="106" width="3.6" height="15" rx="1.2"/>
+<path d="M147.2 193L150.4 193L147.8 214L143.4 214Z"/>
+<path d="M153.5 138Q165 134 177.5 140M153.5 156Q163 160 177.5 154M153.5 170Q166 166 177.5 172M165 137Q163 146 166 156" fill="none" stroke="#D4880F" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M154.5 182Q165 192 176.5 182M148.5 210C152 205 156 197 156.5 189.5" fill="none" stroke="#D4880F" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<g transform="matrix(-1 0 0 1 380 0)">
+<path d="M147 212C162 208 180 216 183 232C185 247 174 257 160 256C151 255 147 248 150 241C153 234 152 230 147 230Z"/>
+<rect x="166" y="106" width="3.6" height="15" rx="1.2"/>
+<rect x="172.4" y="106" width="3.6" height="15" rx="1.2"/>
+<path d="M147.2 193L150.4 193L147.8 214L143.4 214Z"/>
+<path d="M153.5 138Q165 134 177.5 140M153.5 156Q163 160 177.5 154M153.5 170Q166 166 177.5 172M165 137Q163 146 166 156" fill="none" stroke="#D4880F" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M154.5 182Q165 192 176.5 182M148.5 210C152 205 156 197 156.5 189.5" fill="none" stroke="#D4880F" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+</g>
+<g fill="#F3B8A6" stroke="#C4705B">
+<path d="M177.3 182C172 189 168.5 200 170 209C171.5 216 178 217 179.5 209C180.8 200 180.5 190 179.7 182Z"/>
+<path d="M147 216C158 214 170 220 171 232C172 243 165 249 158 248C153 247 152 241 155 236C158 230 154 226 147 226Z"/>
+<g transform="matrix(-1 0 0 1 380 0)">
+<path d="M177.3 182C172 189 168.5 200 170 209C171.5 216 178 217 179.5 209C180.8 200 180.5 190 179.7 182Z"/>
+<path d="M147 216C158 214 170 220 171 232C172 243 165 249 158 248C153 247 152 241 155 236C158 230 154 226 147 226Z"/>
+</g>
+</g>
+<g class="post"><rect x="187.5" y="123" width="5" height="133" rx="2" fill="#F3B8A6" stroke="#C4705B"/><path d="M190 128V252" stroke="#C4705B" stroke-width="0.9"/></g>
+<g class="cut" fill="none"><path d="M190 124L190 160C190 185 198 195 196 218C194 236 190 246 190 256" stroke="#B8730C" stroke-width="6.2"/><path d="M190 124L190 160C190 185 198 195 196 218C194 236 190 246 190 256" stroke="#F2A93B" stroke-width="4.6"/></g>
+<rect x="178" y="110" width="9.5" height="11.5" rx="2" fill="#E7E3EC"/>
+<rect x="192.5" y="110" width="9.5" height="11.5" rx="2" fill="#E7E3EC"/>
+<ellipse cx="183" cy="115.5" rx="4.2" ry="3" fill="#CFC3E6" stroke="#8E7CC3" stroke-width="0.8"/>
+<ellipse cx="197" cy="115.5" rx="4.2" ry="3" fill="#CFC3E6" stroke="#8E7CC3" stroke-width="0.8"/>
+<path d="M181.5 118V124.5M184.5 118V124.5M195.5 118V124.5M198.5 118V124.5" stroke="#7F77DD" stroke-width="0.9"/>
+<path d="M180.7 160V126Q180.7 124.2 182.5 124.2H184.5Q186.3 124.2 186.3 126V158M199.3 160V126Q199.3 124.2 197.5 124.2H195.5Q193.7 124.2 193.7 126V158" fill="none" stroke="#7F77DD" stroke-width="2" stroke-linecap="round"/>
+<g clip-path="url(#nscFR)" fill-rule="evenodd">
+<path class="veil" data-p="1" d="M0 -148H380V350H0ZM162 122L162 108C146 106 132 98 128 90C116 88 112 72 116 62C114 48 130 40 140 46C146 34 164 36 168 44C178 38 190 42 190 50C190 42 202 38 212 44C216 36 234 34 240 46C250 40 266 48 264 62C268 72 264 88 252 90C248 98 234 106 218 108L218 122L203.5 122L203.5 108L176.5 108L176.5 122Z"/>
+<path class="veil" data-p="2" d="M0 -148H380V350H0ZM100 183L148 181Q160 181 160 190L160 208Q160 214 153 215L150 216L146 252Q145 268 134 272C122 276 106 268 98 258C86 246 72 226 72 204C72 192 84 184 100 183ZM280 183L232 181Q220 181 220 190L220 208Q220 214 227 215L230 216L234 252Q235 268 246 272C258 276 274 268 282 258C294 246 308 226 308 204C308 192 296 184 280 183Z"/>
+<path class="veil" data-p="3" d="M0 -148H380V350H0ZM156 117L174 117Q180 117 180 123L180 183Q180 189 174 189L156 189Q150 189 150 183L150 123Q150 117 156 117ZM224 117L206 117Q200 117 200 123L200 183Q200 189 206 189L224 189Q230 189 230 183L230 123Q230 117 224 117Z"/>
+<path class="veil" data-p="4" d="M0 -148H380V350H0ZM189 119L196.5 119Q201.5 119 201.5 124L201.5 256Q201.5 261 196.5 261L189 261Q184 261 184 256L184 124Q184 119 189 119Z"/>
+<path class="veil" data-p="5" d="M0 -148H380V350H0ZM157 205L172.5 205Q186.5 205 186.5 219L186.5 247Q186.5 261 172.5 261L157 261Q143 261 143 247L143 219Q143 205 157 205ZM223 205L207.5 205Q193.5 205 193.5 219L193.5 247Q193.5 261 207.5 261L223 261Q237 261 237 247L237 219Q237 205 223 205Z"/>
+<path class="veil" data-p="6" d="M0 -148H380V350H0Z"/>
+<path class="veil" data-p="7" d="M0 -148H380V350H0ZM180.5 107L199.5 107Q204.5 107 204.5 112L204.5 159Q204.5 164 199.5 164L180.5 164Q175.5 164 175.5 159L175.5 112Q175.5 107 180.5 107Z"/>
+</g>
+</svg>
+<svg style="display:none" id="nsvLR" width="100%" viewBox="0 -148 380 498" role="img">
+<title>Vista lateral, crânio realístico</title><desc>Corte sagital em proporções reais, com a abóbada até o vértice: osso frontal com o seio frontal, base do crânio com a sela túrcica e o clivo, seio esfenoidal, palato, conchas da parede lateral do nariz, bulbo e trato olfatórios.</desc>
+<defs><clipPath id="nscLR"><path d="M376 -137.6C367 -139.5 359 -139.8 350 -139C327 -136 303 -129 280 -125C259 -123 239 -120 220 -115C202 -110 185 -104 170 -96C155 -88 142 -79 132 -68C121 -56 111 -43 104 -30C96 -16 90 -3 86 10C81 24 78 38 76 50C73 64 71 80 72 90C72 94 72.5 95 73 96C74 104 76 108 78 112L46 196C40 208 34 216 36 224C38 232 50 236 66 240C60 252 54 264 55 276C56 284 60 288 63 292C58 298 56 306 58 314C60 324 64 330 66 336Q67 346 78 346L364 346Q376 346 376 334Z"/></clipPath></defs>
+<g clip-path="url(#nscLR)">
+<path d="M376 -137.6C367 -139.5 359 -139.8 350 -139C327 -136 303 -129 280 -125C259 -123 239 -120 220 -115C202 -110 185 -104 170 -96C155 -88 142 -79 132 -68C121 -56 111 -43 104 -30C96 -16 90 -3 86 10C81 24 78 38 76 50C73 64 71 80 72 90C72 94 72.5 95 73 96C74 104 76 108 78 112L46 196C40 208 34 216 36 224C38 232 50 236 66 240C60 252 54 264 55 276C56 284 60 288 63 292C58 298 56 306 58 314C60 324 64 330 66 336Q67 346 78 346L364 346Q376 346 376 334Z" fill="#F5EADF" stroke="#B9AA96" stroke-width="2"/>
+<path d="M119 120L124 106L130 124L186 129L192 125L246 127L251 130C252 148 280 150 281 130L283 125L288 131L335 232L380 244L380 -106C371 -108 361 -109 350 -108C330 -105 306 -98 282 -95C264 -93 246 -89 226 -82C202 -74 182 -63 166 -50C152 -38 140 -24 131 -6C124 8 120 24 118 40C114 70 116 100 119 120Z" fill="#E7E3EC"/>
+<path d="M286 96C294 108 300 122 304 136C303 150 310 172 322 192C326 200 329 205 332 208C338 220 346 236 354 250L380 250L380 150C366 126 344 104 318 94C306 90 294 90 286 96Z" fill="#DDD6E7" stroke="#C6BCD6"/>
+<path d="M246 60C226 62 200 52 198 30C196 10 220 -2 250 -8C290 -15 340 -15 380 -8" fill="none" stroke="#D3CBE0" stroke-width="10" stroke-linecap="round"/>
+<path d="M222 78C196 74 170 56 170 30C170 2 200 -24 248 -34C290 -42 340 -42 380 -36M168 10q-18 -4 -30 -20M190 -22q-10 -18 -8 -40M236 -36q-2 -22 8 -40M290 -42q2 -24 14 -40M340 -42q6 -20 20 -32M166 52q-18 6 -34 -2M176 84q-20 8 -42 6" fill="none" stroke="#CFC8D8" stroke-width="1.5" stroke-linecap="round"/>
+<ellipse cx="254" cy="113" rx="5" ry="2.6" fill="#D3CBE0" stroke="#C6BCD6"/>
+<g fill="#EBE3D2" stroke="#A69C86">
+<path d="M380 -122C371 -124 361 -125 350 -124C328 -121 304 -114 280 -110C259 -108 239 -105 220 -100C203 -95 187 -89 172 -82C158 -75 146 -66 136 -55C127 -45 119 -33 112 -20C106 -8 101 6 97 20C93 32 91 46 89 60C87 68 86 78 87 92L92 112L68 158L73 160L97 119L112 127L120 127L119 120C116 100 114 70 118 40C120 24 124 8 131 -6C140 -24 152 -38 166 -50C182 -63 202 -74 226 -82C246 -89 264 -93 282 -95C306 -98 330 -105 350 -108C361 -109 371 -108 380 -106Z"/>
+<path d="M119 120L124 106L130 124L186 129L192 125L246 127L251 130C252 148 280 150 281 130L283 125L288 131L335 232L327 240L300 208L262 196L232 192L212 193L206 186L204 140L201 134L186 134L132 130L120 128Z"/>
+<path d="M86 242L211 246Q214 248 211 250C190 252 150 256 124 257C110 259 100 270 95 283L80 272C83 262 83 252 86 242Z"/>
+<ellipse cx="316" cy="262" rx="6" ry="9"/>
+</g>
+<path d="M80 272C76 284 71 294 70 303C76 300 88 292 94 282Z" fill="#FDFCF8" stroke="#B5AC9A"/>
+<path d="M100 302C122 270 190 264 242 294" fill="none" stroke="#D6C3B2" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M266 132L270 115" stroke="#B98A9B" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="266" cy="138" rx="10" ry="6.5" fill="#E7C3CF" stroke="#B98A9B"/>
+<path d="M45 236C42 224 46 212 54 200L76 162L99 123Q101 128 106 129.5L110 130.5L100 113C96 104 95 92 94 80C93 66 96 54 103 54C107 54 110 58 111 66C113 80 112 104 108 114L119 131L132 133L186 137L199 137Q202 137 202.5 140L204 150L209 150L209 146Q209 139 216 139L244 137C250 152 280 153 284 142C292 152 296 168 290 178C284 188 262 188 240 185L216 184Q209 184 209 177L209 174L204.6 174L206 186Q207 192 213 194L232 194.5L262 198.5L297 210C304 222 302 250 300 270L298 352L268 352L268 330C268 318 268 312 262 304C250 290 232 262 213 249L211 246L100 242.5L90 242L72 241L59 240.5Z" fill="#D9EAF8" stroke="#CF7F6B" stroke-width="1.1"/>
+<ellipse cx="237" cy="222" rx="3" ry="6" fill="#B7CFE6"/>
+<g class="cut" fill="#F2A93B" stroke="#B8730C" stroke-width="0.8">
+<path d="M104 208C118 198 162 200 198 207C208 210 212 220 204 225C184 234 140 240 116 238C100 236 96 216 104 208Z"/>
+<path d="M100 113L103.2 113.4L113.2 130.8L110 130.5ZM104.8 113.6L108 114L119 131L115.8 130.9Z"/>
+<rect x="204" y="150" width="5.4" height="6" rx="1"/>
+<rect x="204.3" y="160" width="5.4" height="14" rx="1"/>
+<path d="M123 134.5C119 146 121 157 129 159L192 160C198 160 200 150 199 138.5M138 135.5Q135 147 139 159M154 136Q157 147 152 159.5M170 136.5Q167 142 171 146M186 137Q189 142 185 147" fill="none" stroke="#D4880F" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<g fill="#F3B8A6" stroke="#C4705B">
+<path d="M160 147C170 144 188 146 196 150C199 153 196 157 190 157C178 157 166 156 160 153C157 151 157 148 160 147Z"/>
+<path d="M120 166C130 158 160 160 190 166C198 168 202 174 198 178C186 186 150 198 130 198C116 198 112 176 120 166Z"/>
+<path d="M108 210C120 202 160 204 196 210C204 212 206 218 200 221C180 228 140 232 118 230C106 228 102 216 108 210Z"/>
+<path d="M232 212C242 208 250 216 248 228C246 236 240 236 240 228C240 220 236 216 232 216Z"/>
+</g>
+<path d="M172 124L238 123.5" stroke="#8E7CC3" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="158" cy="123" rx="14" ry="3.8" transform="rotate(4.2 158 123)" fill="#CFC3E6" stroke="#8E7CC3"/>
+<path d="M140 135.5V126.5M147 136V127M154 136.5V127.5M161 137V128M168 137.5V128.5M175 138V129" stroke="#7F77DD" stroke-width="1"/>
+<path d="M134 134.8L190 139" stroke="#7F77DD" stroke-width="3.2" stroke-linecap="round"/>
+<g fill-rule="evenodd">
+<path class="veil" data-p="1" d="M0 -148H380V350H0ZM90 80C88 60 94 46 104 48C114 48 118 62 117 82L116 104L124 126Q126 136 118 136L106 135Q98 133 96 122C90 110 90 94 90 80Z"/>
+<path class="veil" data-p="2" d="M0 -148H380V350H0Z"/>
+<path class="veil" data-p="3" d="M0 -148H380V350H0ZM125 130L195 130Q203 130 203 138L203 156Q203 164 195 164L125 164Q117 164 117 156L117 138Q117 130 125 130Z"/>
+<path class="veil" data-p="4" d="M0 -148H380V350H0Z"/>
+<path class="veil" data-p="5" d="M0 -148H380V350H0ZM116 196L194 196Q216 196 216 218L216 224Q216 246 194 246L116 246Q94 246 94 224L94 218Q94 196 116 196Z"/>
+<path class="veil" data-p="6" d="M0 -148H380V350H0ZM212 118L288 118Q302 118 302 132L302 184Q302 198 288 198L212 198Q198 198 198 184L198 132Q198 118 212 118Z"/>
+<path class="veil" data-p="7" d="M0 -148H380V350H0ZM136 112L236 112Q246 112 246 122L246 134Q246 144 236 144L136 144Q126 144 126 134L126 122Q126 112 136 112Z"/>
+</g>
+</g>
+</svg>
+<svg style="display:none" id="nsvF" width="100%" viewBox="0 0 380 350" role="img">
+<title>Vista frontal</title><desc>Composição esquemática de cortes coronais da face: seios frontais, etmoidais e maxilares, septo, conchas nasais, bulbos e epitélio olfatórios.</desc>
+<defs><clipPath id="nscF"><path d="M190 8C250 8 316 14 338 44C356 70 362 120 356 168C352 204 334 236 306 268C286 290 274 300 270 316Q266 332 248 332L132 332Q114 332 110 316C106 300 94 290 74 268C46 236 28 204 24 168C18 120 24 70 42 44C64 14 130 8 190 8Z"/></clipPath></defs>
+<path d="M190 8C250 8 316 14 338 44C356 70 362 120 356 168C352 204 334 236 306 268C286 290 274 300 270 316Q266 332 248 332L132 332Q114 332 110 316C106 300 94 290 74 268C46 236 28 204 24 168C18 120 24 70 42 44C64 14 130 8 190 8Z" fill="#EBE3D2" stroke="#A69C86"/>
+<g>
+<ellipse cx="92" cy="140" rx="40" ry="38" fill="#F7F2E8" stroke="#A69C86"/>
+<circle cx="92" cy="140" r="25" fill="#fff" stroke="#BDB4A2"/>
+<circle cx="92" cy="140" r="10" fill="#B7C4CF"/>
+<circle cx="92" cy="140" r="4.5" fill="#5B6670"/>
+<path d="M190 104L175 104Q172 104 172 107L172 182Q170 186 168 182L168 103Q168 100 165 100L164 100L164 78L186 78L186 40C186 28 172 22 162 28C152 18 136 22 132 36C118 36 112 52 120 64C122 76 134 80 146 78L146 100L140 100Q136 100 136 104L136 184Q136 190 130 190L72 190C58 190 50 196 50 208C50 230 72 242 84 258C94 272 104 286 114 288Q124 289 124 280L124 226Q126 222 128 226L128 296Q128 310 142 310L190 310Z" fill="#D9EAF8" stroke="#CF7F6B" stroke-width="1.2"/>
+</g>
+<g transform="matrix(-1 0 0 1 380 0)">
+<ellipse cx="92" cy="140" rx="40" ry="38" fill="#F7F2E8" stroke="#A69C86"/>
+<circle cx="92" cy="140" r="25" fill="#fff" stroke="#BDB4A2"/>
+<circle cx="92" cy="140" r="10" fill="#B7C4CF"/>
+<circle cx="92" cy="140" r="4.5" fill="#5B6670"/>
+<path d="M190 104L175 104Q172 104 172 107L172 182Q170 186 168 182L168 103Q168 100 165 100L164 100L164 78L186 78L186 40C186 28 172 22 162 28C152 18 136 22 132 36C118 36 112 52 120 64C122 76 134 80 146 78L146 100L140 100Q136 100 136 104L136 184Q136 190 130 190L72 190C58 190 50 196 50 208C50 230 72 242 84 258C94 272 104 286 114 288Q124 289 124 280L124 226Q126 222 128 226L128 296Q128 310 142 310L190 310Z" fill="#D9EAF8" stroke="#CF7F6B" stroke-width="1.2"/>
+</g>
+<path d="M190 105.5V308.5" stroke="#D9EAF8" stroke-width="3"/>
+<g class="cut" fill="#F2A93B" stroke="#B8730C">
+<g>
+<path d="M127 241C150 236 174 246 178 264C182 284 166 302 148 301C136 300 129 290 133 280C137 270 136 263 127 263Z"/>
+<rect x="146" y="78" width="7" height="22" rx="2"/>
+<rect x="157" y="78" width="7" height="22" rx="2"/>
+<rect x="123.5" y="197" width="5" height="30" rx="1.5"/>
+<path d="M136 122Q152 116 168 124M136 146Q149 152 168 144M136 166Q154 160 168 168M152 121Q149 134 154 148M148 149Q152 158 147 164" fill="none" stroke="#D4880F" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M137 183Q152 199 167 183M128 238C133 232 137 214 136 194" fill="none" stroke="#D4880F" stroke-width="3.2" stroke-linecap="round"/>
+</g>
+<g transform="matrix(-1 0 0 1 380 0)">
+<path d="M127 241C150 236 174 246 178 264C182 284 166 302 148 301C136 300 129 290 133 280C137 270 136 263 127 263Z"/>
+<rect x="146" y="78" width="7" height="22" rx="2"/>
+<rect x="157" y="78" width="7" height="22" rx="2"/>
+<rect x="123.5" y="197" width="5" height="30" rx="1.5"/>
+<path d="M136 122Q152 116 168 124M136 146Q149 152 168 144M136 166Q154 160 168 168M152 121Q149 134 154 148M148 149Q152 158 147 164" fill="none" stroke="#D4880F" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M137 183Q152 199 167 183M128 238C133 232 137 214 136 194" fill="none" stroke="#D4880F" stroke-width="3.2" stroke-linecap="round"/>
+</g>
+</g>
+<g fill="#F3B8A6" stroke="#C4705B">
+<path d="M168 181C160 192 154 212 158 228C161 240 172 241 174 229C176 214 174 194 172 181Z"/>
+<path d="M127 246C142 243 157 250 159 264C161 278 153 289 143 288C136 287 135 279 139 272C143 264 138 258 127 258Z"/>
+<g transform="matrix(-1 0 0 1 380 0)">
+<path d="M168 181C160 192 154 212 158 228C161 240 172 241 174 229C176 214 174 194 172 181Z"/>
+<path d="M127 246C142 243 157 250 159 264C161 278 153 289 143 288C136 287 135 279 139 272C143 264 138 258 127 258Z"/>
+</g>
+</g>
+<g class="post"><rect x="186.5" y="104" width="7" height="207" rx="2.5" fill="#F3B8A6" stroke="#C4705B"/><path d="M190 110V305" stroke="#C4705B" stroke-width="1.2"/></g>
+<g class="cut" fill="none"><path d="M190 105L190 150C190 185 201 200 198 235C196 262 190 285 190 310" stroke="#B8730C" stroke-width="8.5"/><path d="M190 105L190 150C190 185 201 200 198 235C196 262 190 285 190 310" stroke="#F2A93B" stroke-width="6.5"/></g>
+<rect x="168.5" y="84" width="19" height="17" rx="3" fill="#E7E3EC"/>
+<rect x="192.5" y="84" width="19" height="17" rx="3" fill="#E7E3EC"/>
+<ellipse cx="178" cy="93" rx="7.5" ry="5.5" fill="#CFC3E6" stroke="#8E7CC3"/>
+<ellipse cx="202" cy="93" rx="7.5" ry="5.5" fill="#CFC3E6" stroke="#8E7CC3"/>
+<path d="M174.5 98V105M178 98.5V105M181.5 98V105M198.5 98V105M202 98.5V105M205.5 98V105" stroke="#7F77DD" stroke-width="1.2"/>
+<path d="M173.5 150V108Q173.5 105.5 176 105.5H182.5Q185 105.5 185 108V148M206.5 150V108Q206.5 105.5 204 105.5H197.5Q195 105.5 195 108V148" fill="none" stroke="#7F77DD" stroke-width="3" stroke-linecap="round"/>
+<g clip-path="url(#nscF)" fill-rule="evenodd">
+<path class="veil" data-p="1" d="M0 0H380V350H0ZM142 103L142 87C126 90 112 76 113 60C104 46 114 30 128 30C134 14 154 12 162 21C172 14 188 18 190 26C192 18 208 14 218 21C226 12 246 14 252 30C266 30 276 46 267 60C268 76 254 90 238 87L238 103L214 103L214 83L166 83L166 103Z"/>
+<path class="veil" data-p="2" d="M0 0H380V350H0ZM72 184L138 184Q146 184 146 192L146 232Q146 240 138 240L129 240L129 284Q128 296 114 294C100 292 88 276 80 262C68 246 44 234 44 208C44 194 56 184 72 184ZM308 184L242 184Q234 184 234 192L234 232Q234 240 242 240L251 240L251 284Q252 296 266 294C280 292 292 276 300 262C312 246 336 234 336 208C336 194 324 184 308 184Z"/>
+<path class="veil" data-p="3" d="M0 0H380V350H0ZM138 97L164 97Q172 97 172 105L172 186Q172 194 164 194L138 194Q130 194 130 186L130 105Q130 97 138 97ZM242 97L216 97Q208 97 208 105L208 186Q208 194 216 194L242 194Q250 194 250 186L250 105Q250 97 242 97Z"/>
+<path class="veil" data-p="4" d="M0 0H380V350H0ZM189 99L198 99Q206 99 206 107L206 308Q206 316 198 316L189 316Q181 316 181 308L181 107Q181 99 189 99Z"/>
+<path class="veil" data-p="5" d="M0 0H380V350H0ZM142 233L164 233Q184 233 184 253L184 286Q184 306 164 306L142 306Q122 306 122 286L122 253Q122 233 142 233ZM238 233L216 233Q196 233 196 253L196 286Q196 306 216 306L238 306Q258 306 258 286L258 253Q258 233 238 233Z"/>
+<path class="veil" data-p="6" d="M0 0H380V350H0Z"/>
+<path class="veil" data-p="7" d="M0 0H380V350H0ZM174 81L206 81Q214 81 214 89L214 146Q214 154 206 154L174 154Q166 154 166 146L166 89Q166 81 174 81Z"/>
+</g>
+</svg>
+<svg style="display:none" id="nsvL" width="100%" viewBox="0 0 380 350" role="img">
+<title>Vista lateral</title><desc>Corte sagital esquemático: seio frontal, células etmoidais, seio esfenoidal, conchas da parede lateral do nariz, bulbo e trato olfatórios.</desc>
+<defs><clipPath id="nscL"><path d="M72 4C62 38 60 72 70 98L26 196C16 214 30 228 44 222L64 232C54 246 46 264 50 284L54 300L56 334Q56 346 68 346L364 346Q376 346 376 334L376 16Q376 4 364 4Z"/></clipPath></defs>
+<g clip-path="url(#nscL)">
+<path d="M72 4C62 38 60 72 70 98L26 196C16 214 30 228 44 222L64 232C54 246 46 264 50 284L54 300L56 334Q56 346 68 346L364 346Q376 346 376 334L376 16Q376 4 364 4Z" fill="#F5EADF" stroke="#B9AA96" stroke-width="2"/>
+<path d="M106 0L380 0L380 192L302 94L296 98C294 118 266 116 264 96L236 96L110 88C108 72 106 44 106 0Z" fill="#E7E3EC"/>
+<path d="M150 30q20 18 46 6M230 22q14 24 44 14M140 64q30 10 52-8M300 50q20 6 40 30" fill="none" stroke="#CFC8D8" stroke-width="1.5" stroke-linecap="round"/>
+<g fill="#EBE3D2" stroke="#A69C86">
+<path d="M80 0L106 0C106 44 108 72 110 88L110 104L92 104L66 140L58 138L80 96C70 66 72 40 80 0Z"/>
+<path d="M110 88L236 96L264 96C266 116 294 118 296 98L302 94L380 192L380 270L304 198L246 180L240 172L240 104L110 104Z"/>
+<path d="M62 246L246 246Q251 252 246 258L100 260C84 262 78 274 74 292L60 292C56 272 58 256 62 246Z"/>
+</g>
+<path d="M60 287L73 289Q71 303 64 313Q59 316 58 309Z" fill="#fff" stroke="#BDB4A2"/>
+<ellipse cx="280" cy="104" rx="10" ry="7" fill="#E7C3CF" stroke="#B98A9B"/>
+<path d="M41 225C37 210 44 198 52 186L88 116Q93 106 100 106L92 92C84 84 82 66 84 52C86 38 98 34 102 46C105 58 104 76 104 88L112 104Q113 106 116 106L236 106Q240 106 240 110L240 114L246 114L246 112Q246 106 252 106L258 106C262 120 294 122 300 118C306 136 304 160 296 172C286 182 262 178 252 172Q246 168 246 160L246 142L240 142L240 168Q240 176 248 182L296 197Q306 200 306 212L302 352L272 352L274 300Q275 290 268 282L246 246L70 246Q59 246 56 237L54 229Z" fill="#D9EAF8" stroke="#CF7F6B" stroke-width="1.2"/>
+<g class="cut" fill="#F2A93B" stroke="#B8730C">
+<path d="M88 208C100 197 150 200 200 202C222 203 240 209 242 221C242 236 218 240 190 241C150 242 104 243 88 236C76 230 78 216 88 208Z"/>
+<path d="M92 92L96.6 90.5L104.6 105.2L100 106ZM99.4 89.5L104 88L112 104L107.4 104.8Z"/>
+<rect x="240" y="114" width="6" height="7" rx="1"/>
+<rect x="240" y="127" width="6" height="15" rx="1"/>
+<path d="M116 107C110 128 114 146 126 148L224 148C232 148 234 130 232 107M140 107Q136 128 142 148M166 107Q170 126 164 148M190 107Q186 130 192 148M212 107Q216 128 210 148M141 126Q154 122 167 128M190 128Q200 134 213 127" fill="none" stroke="#D4880F" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<g fill="#F3B8A6" stroke="#C4705B">
+<path d="M118 160C126 150 160 152 200 154C216 155 228 160 230 168C230 178 214 186 190 190C160 194 132 196 122 186C114 178 112 168 118 160Z"/>
+<path d="M90 210C102 199 150 202 198 204C218 205 234 209 236 217C236 225 216 229 190 229C150 230 110 231 96 226C86 222 84 215 90 210Z"/>
+</g>
+<path d="M165 86.2L232 90.6" stroke="#8E7CC3" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="150" cy="84.5" rx="16" ry="5.5" transform="rotate(3.6 150 84.5)" fill="#CFC3E6" stroke="#8E7CC3"/>
+<path d="M138 107V89.5M144 107V90M150 107V90.3M156 107V90.6M162 107V90.5" stroke="#7F77DD" stroke-width="1.2"/>
+<path d="M128 108.5H196" stroke="#7F77DD" stroke-width="4" stroke-linecap="round"/>
+<g fill-rule="evenodd">
+<path class="veil" data-p="1" d="M0 0H380V350H0ZM80 60C76 40 86 26 96 28C108 28 112 44 110 64L110 84L120 104Q122 112 114 112L100 112Q92 110 90 100C82 92 80 76 80 60Z"/>
+<path class="veil" data-p="2" d="M0 0H380V350H0Z"/>
+<path class="veil" data-p="3" d="M0 0H380V350H0ZM118 100L228 100Q238 100 238 110L238 144Q238 154 228 154L118 154Q108 154 108 144L108 110Q108 100 118 100Z"/>
+<path class="veil" data-p="4" d="M0 0H380V350H0Z"/>
+<path class="veil" data-p="5" d="M0 0H380V350H0ZM96 194L222 194C257 194 257 246 222 246L96 246C61 246 61 194 96 194Z"/>
+<path class="veil" data-p="6" d="M0 0H380V350H0ZM248 92L298 92Q312 92 312 106L312 174Q312 188 298 188L248 188Q234 188 234 174L234 106Q234 92 248 92Z"/>
+<path class="veil" data-p="7" d="M0 0H380V350H0ZM130 72L232 72Q242 72 242 82L242 108Q242 118 232 118L130 118Q120 118 120 108L120 82Q120 72 130 72Z"/>
+</g>
+</g>
+</svg>
+<ul class="legend">
+<li><i style="background:#F2A93B"></i>removido ou remodelado</li>
+<li><i style="background:#D9EAF8;outline:1px solid #9DB9D4"></i>ar</li>
+<li><i style="background:#F3B8A6"></i>mucosa</li>
+<li><i style="background:#EBE3D2;outline:1px solid #A69C86"></i>osso</li>
+<li><i style="background:#7F77DD"></i>tecido olfatório</li>
+<li><i style="background:#E7E3EC;outline:1px solid #B5ADC4"></i>encéfalo</li>
+</ul>
+</figure>
+<style>
+.cap h2{font-family:var(--body);font-size:15px;font-weight:600;margin:0 0 2px}
+.cap p{margin:0;font-size:15px;color:var(--muted);min-height:6em}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.chips button{min-height:44px;padding:0 12px;text-align:left;font-size:14px;background:transparent;border:1px solid var(--line);border-radius:8px}
+.chips button.wide{grid-column:1/-1}
+.chips button.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:500}
+.note{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.credit{margin:0;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.credit a{color:var(--accent)}
+</style>
+<section class="cap" aria-live="polite">
+<h2 id="nsn">Visão geral</h2>
+<p id="nsd">Em âmbar, o que cada procedimento remove ou remodela; em roxo, o sistema olfatório, que nenhum deles opera. Toque em um item para destacar a região e no desenho para alternar antes e depois.</p>
+</section>
+<div class="chips">
+<button data-p="1">Frontal</button><button data-p="2">Maxilar</button>
+<button data-p="3">Etmoide</button><button data-p="4">Septo</button>
+<button data-p="5">Cornetos</button><button data-p="6">Esfenoide</button>
+<button class="wide" data-p="7">Sistema olfatório (não operado)</button>
+</div>
+<p class="note">Desenho didático e genérico: não reproduz a anatomia de um paciente. A vista frontal combina cortes de profundidades diferentes. No modo realístico o crânio aparece inteiro, sem a mandíbula e em proporções de adulto, por isso os detalhes ficam menores.</p>
+<p class="credit">Bruno Mota · <a href="https://metabio.netlify.app/">metaBIO</a>, Instituto de Física, UFRJ</p>
+</main>
+<script>
+(function () {
+  var P = [
+    {n: 'Visão geral', d: 'Em âmbar, o que cada procedimento remove ou remodela; em roxo, o sistema olfatório, que nenhum deles opera. Toque em um item para destacar a região e no desenho para alternar antes e depois.', v: [0, 1]},
+    {n: 'Sinusotomia frontal intranasal bilateral', d: 'Alarga o recesso frontal, o canal estreito por onde o seio frontal drena para o nariz, retirando as lamelas ósseas que o estreitam.', v: [0, 1]},
+    {n: 'Sinusectomia maxilar via endonasal bilateral', d: 'Retira o processo uncinado e amplia o óstio natural do seio maxilar no meato médio, o que dá acesso para limpar o interior do seio.', v: [0]},
+    {n: 'Etmoidectomia intranasal por vídeo bilateral', d: 'Remove as paredes finas entre as células etmoidais: o labirinto vira uma cavidade única aberta para o nariz. Órbita e base do crânio são os limites preservados.', v: [0, 1]},
+    {n: 'Rinosseptoplastia funcional', d: 'Realinha o septo desviado e corrige a pirâmide e as válvulas nasais para desobstruir o fluxo de ar; a finalidade é respiratória, não estética. O desenho mostra só o septo.', v: [0]},
+    {n: 'Turbinectomia bilateral', d: 'Ressecção parcial das conchas nasais (cornetos), em geral as inferiores, para abrir espaço à passagem de ar junto ao assoalho do nariz.', v: [0, 1]},
+    {n: 'Sinusotomia esfenoidal por vídeo bilateral', d: 'Amplia o óstio na parede anterior do seio esfenoidal, que fica atrás do etmoide e logo abaixo da sela túrcica, onde está a hipófise.', v: [1]},
+    {n: 'Sistema olfatório', d: 'Epitélio olfatório (faixa roxa) no teto do nariz; seus axônios cruzam a lâmina cribriforme até o bulbo (oval lilás), dentro do crânio. Não é operado: etmoidectomia e esfenoidotomia passam ao lado.', v: [0, 1]}
+  ];
+  var N = ['Não aparece na vista frontal: o esfenoide fica atrás deste plano.', 'Não aparece na vista lateral.'];
+  var ph = 0, vw = 0, st = 1, sel = 0;
+  var R = document.getElementById('nsx');
+  var V = ['nsvF', 'nsvL', 'nsvFR', 'nsvLR'].map(function (id) { return document.getElementById(id); });
+  function q(s) { return Array.prototype.slice.call(R.querySelectorAll(s)); }
+  function mark(attr, val) {
+    q('[data-' + attr + ']').forEach(function (b) {
+      var on = +b.getAttribute('data-' + attr) === val;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on);
+    });
+  }
+  function draw() {
+    R.classList.toggle('after', ph === 1);
+    V.forEach(function (s, i) { s.style.display = i === st * 2 + vw ? '' : 'none'; });
+    q('.veil').forEach(function (e) { e.style.opacity = (sel && +e.getAttribute('data-p') === sel) ? 1 : 0; });
+    mark('ph', ph); mark('vw', vw); mark('st', st);
+    q('.chips button').forEach(function (b) {
+      var on = +b.getAttribute('data-p') === sel;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on);
+    });
+    document.getElementById('nsn').textContent = P[sel].n;
+    document.getElementById('nsd').textContent = P[sel].v.indexOf(vw) < 0 ? N[vw] : P[sel].d;
+  }
+  q('[data-ph]').forEach(function (b) { b.onclick = function () { ph = +b.getAttribute('data-ph'); draw(); }; });
+  q('[data-vw]').forEach(function (b) { b.onclick = function () { vw = +b.getAttribute('data-vw'); draw(); }; });
+  q('[data-st]').forEach(function (b) { b.onclick = function () { st = +b.getAttribute('data-st'); draw(); }; });
+  q('.chips button').forEach(function (b) {
+    b.onclick = function () {
+      var p = +b.getAttribute('data-p');
+      sel = sel === p ? 0 : p;
+      if (sel && P[sel].v.indexOf(vw) < 0) vw = P[sel].v[0];
+      draw();
+    };
+  });
+  V.forEach(function (s) { s.onclick = function () { ph = 1 - ph; draw(); }; });
+  draw();
+})();
+</script>
+</body>
+</html>
